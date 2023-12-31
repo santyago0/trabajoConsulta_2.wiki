@@ -1,1 +1,1 @@
-# Patron Observer
+# Patrón Observer
