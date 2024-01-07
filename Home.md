@@ -3,6 +3,7 @@
 La programación reactiva, al igual que la programación orientada a objetos o la programación funcional; es un paradigma de programación.
 El enfoque de este paradigma son los datos, trabajar con el flujo de datos de manera que la ejecución de las operaciones de nuestro
 programa sea de manera asíncrona.
+
 La ejecución asíncrona de instrucciones implica muchos beneficios, mejoras a la experiencia de usuario, al rendimiento del código, etc.
 Sin embargo, es más complicada de razonar y puede presentar desafíos como el compartir información entre dos operaciones que se ejecutan
 en distintos puntos del tiempo.
