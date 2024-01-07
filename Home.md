@@ -11,9 +11,9 @@ en distintos puntos del tiempo.
 ## Características:
 Las principales características que ofrece la programación reactiva, es que permite que los sistemas sean:
 
-- Responsivos: aseguran la calidad del servicio cumpliendo unos tiempos de respuesta establecidos. Además define límites en dichos tiempos
+- **Responsivos:** aseguran la calidad del servicio cumpliendo unos tiempos de respuesta establecidos. Además define límites en dichos tiempos
 de respuesta, de forma que los problemas pueden ser detectados rápidamente y tratados de forma efectiva.
-- Resilientes: se mantienen responsivos incluso cuando se enfrentan a situaciones de error.
-- Elásticos: se mantienen responsivos incluso ante aumentos en la carga de trabajo.
-- Orientados a mensajes: minimizan el acoplamiento entre componentes al establecer interacciones basadas en el intercambio de mensajes de
+- **Resilientes:** se mantienen responsivos incluso cuando se enfrentan a situaciones de error.
+- **Elásticos:** se mantienen responsivos incluso ante aumentos en la carga de trabajo.
+- **Orientados a mensajes:** minimizan el acoplamiento entre componentes al establecer interacciones basadas en el intercambio de mensajes de
 manera asíncrona. Afectando, positivamente a todo el sistema. 
