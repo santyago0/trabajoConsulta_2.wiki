@@ -20,7 +20,7 @@ para un Array.
 a la salida. La salida observable sólo se completa una vez que se han completado todas las observables de entrada. Cualquier
 error entregado por un observable será emitido inmediatamente en la salida del observable.
 
-## ** Operaciones de Multidifusión:**
+## **Operaciones de Multidifusión:**
 - ```do()```: Intercepta cada emisión en la fuente y ejecuta una función, pero devuelve una salida que es idéntica a la fuente.
 - ```multicast()```: Devuelve un Observable que emite los resultados de la invocación de un selector en los elementos emitidos
 por un ConnectableObservable (clase que extiende de Observable) que comparte una sola suscripción al stream subyacente.
