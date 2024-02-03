@@ -5,6 +5,6 @@ Un observador es un objeto que observa los cambios de uno o más sujetos; por ot
 mantiene una lista de sus observadores y les notifica automáticamente cuando cambia de estado.
 
 Una definición para el patrón Observer; es una dependencia de uno a varios entre objetos, así cuando un objeto cambia
-de estado, todos los que dependen de él sean notificados y actualizados automáticamente". Este patrón es el núcleo de
+de estado, todos los que dependen de él sean notificados y actualizados automáticamente. Este patrón es el núcleo de
 la programación reactiva. Se ajusta perfectamente al su concepto al proporcionar las estructuras para implementar el
 mecanismo produce/react
